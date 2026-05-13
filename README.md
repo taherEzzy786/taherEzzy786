@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm taking data science as an elective while pursuing my BCA degree.<br>having an experience of a CCTV installation job for 3 month,<br>having a hobbies of playing sports like cricket, football, etc.<br>Fun fact: I have ADHD, and instead of suffering from it, I'm working to make it as my brain style<br>
+I'm taking data science as an elective while pursuing my BCA degree.<br>having an experience of a CCTV installation job for 3 month,<br>having a hobbies of playing sports like cricket, football, etc.<br>
 
 
 ## 🌐 Socials:
